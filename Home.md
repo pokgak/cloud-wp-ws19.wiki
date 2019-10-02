@@ -8,7 +8,10 @@
 * Runtime Komponente: Managed Kubernetes
   - built-in server-side service discovery
   - easy deployment of services
-* IAM Komponente:TODO
+* IAM Komponente:
+  - Use managed IAM service
+    - GCP IAM
+  - Self-hosted access management solution: [OpenAM](https://github.com/OpenIdentityPlatform/OpenAM)
 * Storage Komponente:
   - Azure Storage
   - GCP Cloud Storage
