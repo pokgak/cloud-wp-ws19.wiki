@@ -15,7 +15,7 @@ Helloworld implementiert nach dem [Beispiel von Google](https://cloud.google.com
 
 `gcloud container images list-tags eu.gcr.io/ornate-antler-254609/helloworld` -- Auflistung der aktuellen Revisionen des Images.
 
-6. Image in unter *Cloud Run* auf der Google Cloud Platform deployen.  
+6. Image in unter **Cloud Run** auf der Google Cloud Platform deployen.  
 
 Link zur deployeden Webanwendung:
 https://helloworld-4ergqeef4a-ew.a.run.app/
