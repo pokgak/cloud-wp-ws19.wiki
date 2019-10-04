@@ -12,7 +12,8 @@
 * IAM Komponente:
   - Use managed IAM service
     - GCP IAM
-  - Self-hosted access management solution: [OpenAM](https://github.com/OpenIdentityPlatform/OpenAM)
+  - [OpenAM](https://github.com/OpenIdentityPlatform/OpenAM)
+  - TODO
 * Storage Komponente:
   - Azure Storage
   - GCP Cloud Storage
