@@ -18,6 +18,8 @@
   - GCP Cloud Storage
 
 ## Architektur
+![architecture](https://user-images.githubusercontent.com/35668340/66206886-a9919100-e6b1-11e9-84b2-02c8ecbba908.png)
+
 * Microservice Pattern
 * [API Gateway](https://microservices.io/patterns/apigateway.html)
 * Access Token (e.g. JWT)
