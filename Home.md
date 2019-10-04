@@ -8,6 +8,7 @@
 * Runtime Komponente: Managed Kubernetes
   - built-in server-side service discovery
   - easy deployment of services
+  - local deployment for testing/running in CI/CD
 * IAM Komponente:
   - Use managed IAM service
     - GCP IAM
