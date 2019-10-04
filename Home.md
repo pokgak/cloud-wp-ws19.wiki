@@ -17,7 +17,6 @@
   - GCP Cloud Storage
 
 ## Architektur
-![](https://github.com/pokgak/cloud-wp-ws19/issues/2#issuecomment-538372728)
 * Microservice Pattern
 * [API Gateway](https://microservices.io/patterns/apigateway.html)
 * Access Token (e.g. JWT)
