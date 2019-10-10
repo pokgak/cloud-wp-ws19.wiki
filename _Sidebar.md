@@ -17,7 +17,7 @@ API
 </li>
 <li>
 
-[User/Auth](https://github.com/pokgak/cloud-wp-ws19/wiki/API-User)
+[User](https://github.com/pokgak/cloud-wp-ws19/wiki/API-User)
 
 </li>
 <li>
