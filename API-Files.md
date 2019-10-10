@@ -3,18 +3,17 @@
 This article documentates the Files API.
 
 This API is designed for use in Clouddrop context. 
-TODO!!!
+
 ### Services:
-1. [Register](#register)
-1. [Login](#login)
-1. [Logout](#logout)
-1. [Authenticate a token](#authenticate-a-token)
-1. [Get a single user](#get-user)
-1. [Update user data](#update-user)
-1. [Delete a user](#delete-user)
+1. [Add a new File](#Add a new File)
+1. [Update an existing file](#Update an existing file)
+1. [Download a file](#Download a file)
+1. [Delete a file](#Delete a file)
+1. [List of files](#List of files)
+1. [Search for a file with specific parameters](#Search for a file with specific parameters)
 
 ***
-# Register
+# Add a new File
 ## REQUEST
 - **POST** `/user`
 ###### + HEADER
@@ -41,7 +40,7 @@ TODO!!!
 ```
 ***
 
-# Login
+# Update an existing file
 ## REQUEST
 - **GET** `/user/login`
 ###### + HEADER
@@ -62,7 +61,7 @@ TODO!!!
 ```
 ***
 
-# Logout
+# Download a file
 ## REQUEST
 - **GET** `/user/logout`
 ###### + HEADER
@@ -82,7 +81,7 @@ TODO!!!
 ```
 ***
 
-# Authenticate a token
+# Delete a file
 ## REQUEST
 - **GET** `/user/auth`
 ###### + HEADER
@@ -108,7 +107,7 @@ TODO!!!
 </auth>
 ```
 ***
-# Get user
+# List of files
 ## REQUEST
 - **GET** `/user/{email}`
 ###### + HEADER
@@ -136,7 +135,7 @@ TODO!!!
 ```
 ***
 
-# Update user
+# Search for a file with specific parameters
 ## REQUEST
 - **PUT** `/user/{email}`
 ###### + HEADER
@@ -152,26 +151,6 @@ TODO!!!
 	<email>some@address.com</email>
 	<password>*******</password>
 </user>
-```
-## RESPONSE
-###### + HEADER
-|Headername|Value|
-|----------|-----|
-|Statuscode|204|
-###### + BODY
-```xml
-```
-***
-
-# Delete user
-## REQUEST
-- **DELETE** `user/{email}`
-###### + HEADER
-|Headername|Value|
-|----------|-----|
-|client-token|xyz|
-###### + BODY
-```xml
 ```
 ## RESPONSE
 ###### + HEADER
