@@ -3,7 +3,7 @@
 <ol>
 <li>
 
-[User/Auth](home-test.md)
+[User/Auth](https://github.com/pokgak/cloud-wp-ws19/wiki/Home-test)
 
 </li>
 <li>
