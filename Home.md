@@ -1,3 +1,7 @@
+<p align="center"> 
+<img src="https://github.com/pokgak/cloud-wp-ws19/blob/master/clouddrop_logo_400x200.png">
+</p>
+
 ## Cloud Anbieter
 
 * Google Cloud
