@@ -1,5 +1,3 @@
-# Deploying to Kubernetes
-
 Ziel: Deploy ein Container image im Kubernetes locally (auf eigenem PC).
 
 Dieser wiki Eintrag ist basiert auf dieser Tutorial: https://www.baeldung.com/spring-boot-minikube
