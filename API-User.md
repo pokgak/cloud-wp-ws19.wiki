@@ -20,7 +20,7 @@ This API is designed for use in Clouddrop context.
 >###### HEADER
 >|Headername|Value|
 >|----------|-----|
->|type      |application/json|
+>|Content-Type|application/json|
 >###### BODY
 >```json
 >{
@@ -76,7 +76,7 @@ This API is designed for use in Clouddrop context.
 >|Headername|Value|
 >|----------|-----|
 >|Statuscode|200  |
->|type      |application/json|
+>|Content-Type|application/json|
 >###### BODY 
 >```json
 >{
@@ -98,7 +98,7 @@ This API is designed for use in Clouddrop context.
 >|Headername|Value|
 >|----------|-----|
 >|Statuscode|200  |
->|type      |application/json|
+>|Content-Type|application/json|
 >###### BODY
 >```json
 >{
@@ -117,7 +117,7 @@ This API is designed for use in Clouddrop context.
 >|Headername|Value|
 >|----------|-----|
 >|Authorization|`Bearer <JSON Web Token>`|
->|type      |application/json|
+>|Content-Type|application/json|
 >###### BODY
 >```json
 >{
