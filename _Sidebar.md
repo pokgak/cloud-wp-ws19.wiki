@@ -35,7 +35,7 @@ Tutorials
 <ol>
 <li>
 
-[Helloworld on GCP](https://github.com/pokgak/cloud-wp-ws19/wiki/Home-test)
+[Helloworld on GCP](https://github.com/pokgak/cloud-wp-ws19/wiki/Helloworld-auf-GCP)
 
 </li>
 <li>
