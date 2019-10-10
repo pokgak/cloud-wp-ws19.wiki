@@ -82,7 +82,7 @@ This API is designed for use in Clouddrop context.
 ```
 ***
 
-# Autheticate a token
+# Authenticate a token
 ## REQUEST
 - **GET** `/user/auth`
 ###### + HEADER
