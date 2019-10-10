@@ -12,7 +12,7 @@ API
 <ol>
 <li>
 
-[Gateway](https://github.com/pokgak/cloud-wp-ws19/wiki/API-Gateway)
+[API Gateway](https://github.com/pokgak/cloud-wp-ws19/wiki/API-Gateway)
 
 </li>
 <li>
