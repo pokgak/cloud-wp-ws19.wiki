@@ -50,16 +50,35 @@ a binary data
 |----------|-----|
 |Authorization|Bearer `<token>`|
 ###### + BODY
-```xml
+```json
 ```
 ## RESPONSE
 ###### + HEADER
 |Headername|Value|
 |----------|-----|
-|Statuscode|204  |
-|client-token|xyz  |
+|Statuscode|200  |
+|Statuscode|404  |
+
 ###### + BODY
-```xml
+```json
+{
+  "id": -9223372036854776000,
+  "category": {
+    "id": 0,
+    "name": "string"
+  },
+  "name": "doggie",
+  "photoUrls": [
+    "string"
+  ],
+  "tags": [
+    {
+      "id": 0,
+      "name": "string"
+    }
+  ],
+  "status": "available"
+}
 ```
 ***
 
@@ -69,17 +88,35 @@ a binary data
 ###### + HEADER
 |Headername|Value|
 |----------|-----|
-|client-token|xyz  |
+|Authorization|Bearer `<token>`|
 ###### + BODY
-```xml
+```json
 ```
 ## RESPONSE
 ###### + HEADER
 |Headername|Value|
 |----------|-----|
-|Statuscode|204  |
+|Statuscode|200  |
 ###### + BODY
-```xml
+```json
+{
+  "id": 0,
+  "category": {
+    "id": 0,
+    "name": "string"
+  },
+  "name": "doggie",
+  "photoUrls": [
+    "string"
+  ],
+  "tags": [
+    {
+      "id": 0,
+      "name": "string"
+    }
+  ],
+  "status": "available"
+}
 ```
 ***
 
@@ -89,24 +126,17 @@ a binary data
 ###### + HEADER
 |Headername|Value|
 |----------|-----|
-|client-token|xyz  |
+|Authorization|Bearer `<token>`|
 ###### + BODY
-```xml
+```json
 ```
 ## RESPONSE
 ###### + HEADER
 |Headername|Value|
 |----------|-----|
 |Statuscode|200  |
-|type      |application/xml|
 ###### + BODY 
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<auth>
-	<client-token>xyz</client-token>
-	<email>some@address.com</email>
-	<role>user</role>
-</auth>
+```json
 ```
 ***
 # List of files
@@ -115,25 +145,17 @@ a binary data
 ###### + HEADER
 |Headername|Value|
 |----------|-----|
-|client-token|xyz|
+|Authorization|Bearer `<token>`|
 ###### + BODY
-```xml
+```json
 ```
 ## RESPONSE
 ###### + HEADER
 |Headername|Value|
 |----------|-----|
 |Statuscode|200  |
-|type      |application/xml|
 ###### + BODY
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<user>
-	<name>Some Name</name>
-	<email>some@address.com</email>
-	<password>*******</password>
-	<role>user</role>
-</user>
+```json
 ```
 ***
 
@@ -143,16 +165,9 @@ a binary data
 ###### + HEADER
 |Headername|Value|
 |----------|-----|
-|client-token|xyz|
-|type      |application/xml|
+|Authorization|Bearer `<token>`|
 ###### + BODY
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<user>
-	<name>New Name</name>
-	<email>some@address.com</email>
-	<password>*******</password>
-</user>
+```json
 ```
 ## RESPONSE
 ###### + HEADER
@@ -160,6 +175,6 @@ a binary data
 |----------|-----|
 |Statuscode|204|
 ###### + BODY
-```xml
+```json
 ```
 ***
