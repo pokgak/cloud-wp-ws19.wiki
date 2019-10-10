@@ -4,17 +4,23 @@ This article documentates the User/Auth API.
 
 This API is designed for use in Clouddrop context. 
 
+### Services:
+1. [Register](#register)
+1. [Login](#login)
+1. [Logout](#logout)
+1. [Authenticate a token](#authenticate-a-token)
+1. [Get a single user](#get-user)
+1. [Update user data](#update-user)
+1. [Delete a user](#delete-user)
+
 ***
-## Register
-
-##### REQUEST
+# Register
+## REQUEST
 - **POST** `/user`
-
 ###### + HEADER
 |Headername|Value|
 |----------|-----|
 |type      |application/xml|
-
 ###### + BODY
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -22,29 +28,157 @@ This API is designed for use in Clouddrop context.
 	<name>Some Name</name>
 	<email>some@address.com</email>
 	<password>*******</password>
-	<role>client</role>
+	<role>user</role>
 </user>
 ```
-##### RESPONSE
+## RESPONSE
+###### + HEADER
+|Headername|Value|
+|----------|-----|
+|Statuscode|204  |
+###### + BODY
+```xml
+```
+***
 
+# Login
+## REQUEST
+- **GET** `/user/login`
+###### + HEADER
+|Headername|Value|
+|----------|-----|
+|Auth      |`"Basic " + encodedBase64(Email:Password)`|
+###### + BODY
+```xml
+```
+## RESPONSE
+###### + HEADER
+|Headername|Value|
+|----------|-----|
+|Statuscode|204  |
+|client-token|xyz  |
+###### + BODY
+```xml
+```
+***
+
+# Logout
+## REQUEST
+- **GET** `/user/logout`
+###### + HEADER
+|Headername|Value|
+|----------|-----|
+|client-token|xyz  |
+###### + BODY
+```xml
+```
+## RESPONSE
+###### + HEADER
+|Headername|Value|
+|----------|-----|
+|Statuscode|204  |
+###### + BODY
+```xml
+```
+***
+
+# Autheticate a token
+## REQUEST
+- **GET** `/user/auth`
+###### + HEADER
+|Headername|Value|
+|----------|-----|
+|client-token|xyz  |
+###### + BODY
+```xml
+```
+## RESPONSE
 ###### + HEADER
 |Headername|Value|
 |----------|-----|
 |Statuscode|200  |
-
-###### + BODY
+|type      |application/xml|
+###### + BODY 
 ```xml
-
+<?xml version="1.0" encoding="UTF-8"?>
+<auth>
+	<client-token>xyz</client-token>
+	<email>some@address.com</email>
+	<role>user</role>
+</auth>
 ```
 ***
-**GET** `/user/login`
+# Get user
+## REQUEST
+- **GET** `/user/{email}`
+###### + HEADER
+|Headername|Value|
+|----------|-----|
+|client-token|xyz|
+###### + BODY
+```xml
+```
+## RESPONSE
+###### + HEADER
+|Headername|Value|
+|----------|-----|
+|Statuscode|200  |
+|type      |application/xml|
+###### + BODY
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<user>
+	<name>Some Name</name>
+	<email>some@address.com</email>
+	<password>*******</password>
+	<role>user</role>
+</user>
+```
+***
 
-**GET** `/user/logout`
+# Update user
+## REQUEST
+- **PUT** `/user/{email}`
+###### + HEADER
+|Headername|Value|
+|----------|-----|
+|client-token|xyz|
+|type      |application/xml|
+###### + BODY
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<user>
+	<name>New Name</name>
+	<email>some@address.com</email>
+	<password>*******</password>
+</user>
+```
+## RESPONSE
+###### + HEADER
+|Headername|Value|
+|----------|-----|
+|Statuscode|204|
+###### + BODY
+```xml
+```
+***
 
-**GET** `/user/aauth`
-
-**GET** `/user/{UUID}`
-
-**PUT** `/user/{UUID}`
-
-**DELETE** `user/{UUID}`
+# Delete user
+## REQUEST
+- **DELETE** `user/{email}`
+###### + HEADER
+|Headername|Value|
+|----------|-----|
+|client-token|xyz|
+###### + BODY
+```xml
+```
+## RESPONSE
+###### + HEADER
+|Headername|Value|
+|----------|-----|
+|Statuscode|204|
+###### + BODY
+```xml
+```
+***
